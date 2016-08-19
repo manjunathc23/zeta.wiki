@@ -1,0 +1,1 @@
+WIP : Explain how to follow Zeta's TDD approach and how to make sure the testing is included in the every steps. 
