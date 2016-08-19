@@ -1,0 +1,1 @@
+WIP : Explain how to implement MVP Pattern across the app. 
